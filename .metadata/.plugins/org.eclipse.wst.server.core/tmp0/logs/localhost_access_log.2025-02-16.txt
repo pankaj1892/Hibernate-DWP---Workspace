@@ -1,0 +1,14 @@
+127.0.0.1 - - [16/Feb/2025:22:02:34 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [16/Feb/2025:22:02:34 +0530] "GET /Restaurant_management_system/ HTTP/1.1" 404 784
+0:0:0:0:0:0:0:1 - - [16/Feb/2025:22:02:35 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [16/Feb/2025:22:03:26 +0530] "GET /Restaurant_management_system/menu.html HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [16/Feb/2025:22:03:26 +0530] "GET /Restaurant_management_system/css/form.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [16/Feb/2025:22:03:51 +0530] "GET /Restaurant_management_system/readAllMenu.jsp HTTP/1.1" 200 889
+0:0:0:0:0:0:0:1 - - [16/Feb/2025:22:09:05 +0530] "GET /Restaurant_management_system/readAllMenu.jsp HTTP/1.1" 200 889
+0:0:0:0:0:0:0:1 - - [16/Feb/2025:22:09:13 +0530] "GET /Restaurant_management_system/AddMenuItemServlet?menuId=8&name=coffee&price=10 HTTP/1.1" 200 1262
+0:0:0:0:0:0:0:1 - - [16/Feb/2025:22:09:21 +0530] "GET /Restaurant_management_system/DeleteMenuItemServlet?id=8 HTTP/1.1" 200 903
+0:0:0:0:0:0:0:1 - - [16/Feb/2025:22:09:28 +0530] "GET /Restaurant_management_system/updateMenuItem.jsp?id=2 HTTP/1.1" 200 474
+0:0:0:0:0:0:0:1 - - [16/Feb/2025:22:09:33 +0530] "GET /Restaurant_management_system/UpdateMenuItemServlet?id=2&name=coffee&price=2878 HTTP/1.1" 200 905
+0:0:0:0:0:0:0:1 - - [16/Feb/2025:22:10:07 +0530] "GET /Restaurant_management_system/readAllMenu.jsp HTTP/1.1" 200 891
+0:0:0:0:0:0:0:1 - - [16/Feb/2025:22:10:14 +0530] "GET /Restaurant_management_system/GetMenueItemServlet?menuId=2 HTTP/1.1" 404 803
+0:0:0:0:0:0:0:1 - - [16/Feb/2025:22:10:18 +0530] "GET /Restaurant_management_system/GetMenueItemServlet?menuId=2 HTTP/1.1" 404 803

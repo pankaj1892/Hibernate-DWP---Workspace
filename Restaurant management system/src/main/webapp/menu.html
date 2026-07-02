@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link rel="stylesheet" href="css/form.css">
+</head>
+<body>
+	<h2>Add Menu Item</h2>
+	<form action="AddMenuItemServlet" method="get">
+		Item ID: <input type="text" name="menuId" required><br>Item
+		Name: <input type="text" name="name" required><br> Price:
+		<input type="text" name="price" required><br> <input
+			type="submit" value="Submit">
+	</form>
+	<h2>Show Menu Item By ID</h2>
+	<form action="GetMenueItemServlet" Method="get">
+		Item ID: <input type="text" name="menuId" required><br> <input
+			type="submit" value="Show">
+	</form>
+
+	<form action="GetMenuItemServlet" Method="get"></form>
+	<a href="readAllMenu.jsp">Read All Menu Item </a>
+</body>
+</html>

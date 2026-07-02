@@ -1,0 +1,7 @@
+127.0.0.1 - - [14/Feb/2025:12:44:43 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [14/Feb/2025:12:44:44 +0530] "GET /Mobile_Data/ HTTP/1.1" 404 767
+0:0:0:0:0:0:0:1 - - [14/Feb/2025:12:44:45 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [14/Feb/2025:12:44:52 +0530] "GET /Mobile_Data/mobile.html HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [14/Feb/2025:12:44:52 +0530] "GET /Mobile_Data/css/form.css HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [14/Feb/2025:12:45:12 +0530] "GET /Mobile_Data/readMobile.jsp HTTP/1.1" 200 618
+0:0:0:0:0:0:0:1 - - [14/Feb/2025:12:46:45 +0530] "GET /Mobile_Data/readMobile.jsp HTTP/1.1" 200 631

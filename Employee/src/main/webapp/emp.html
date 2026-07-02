@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link rel="stylesheet" href="./css/form.css">
+</head>
+<body>
+
+	<h2>Add Employee</h2>
+	<form action="AddEmployeeServlet" method="get">
+		ID: <input type="text" name="id" required><br> Name: <input
+			type="text" name="name" required><br> Salary: <input
+			type="text" name="salary" required><br> <input
+			type="submit" value="Submit">
+	</form>
+	<h2>Show Employee By ID</h2>
+	<form action="GetEmployeeservlet" Method="get">
+		ID: <input type="text" name="id" required><br> <input
+			type="submit" value="Show">
+	</form>
+
+	<form action="GetEmployeeServlet" Method="get"></form>
+	<a href="readEmployee.jsp">Read All Employee</a>
+</body>
+</html>

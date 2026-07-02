@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+	<h1>Add Payment to Cheque</h1>
+	<form action="AddChequeServlet" method="get">
+		P ID<input type="text" name="id"><br> P DATE<input
+			type="date" name="date"><br> P AMOUNT<input type="text"
+			name="amt"><br> CHEQUE NO<input type="text"
+			name="chequeNo"><br> CHEQUE TYPE <input type="text"
+			name="chequety"><br> <input type="submit" name="SAVE"><br>
+
+	</form>
+	<h1>Add Payment to Credit Card</h1>
+	<form action="AddCreditCardServlet" method="get">
+		PAYMENT ID<input type="text" name="id"><br> DATE<input
+			type="date" name="date"><br> AMOUNT<input type="text"
+			name="amt"><br> CREFUTCARD NO<input type="text"
+			name="creditcardNo"><br> CREDITCARD TYPE <input
+			type="text" name="creditcardty"><br> <input
+			type="submit" name="SAVE"><br>
+
+	</form>
+	<a href="read.jsp">Read Cheques </a>
+</body>
+</html>
